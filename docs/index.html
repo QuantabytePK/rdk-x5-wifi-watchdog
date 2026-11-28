@@ -70,17 +70,31 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:12p
 summary{font-weight:600;cursor:pointer}
 details p{color:var(--muted);margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:.92rem}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand img{width:40px;height:40px;border-radius:10px;background:#fff}
+.madeby{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:4px}
+.madeby img{width:52px;height:52px;border-radius:12px;background:#fff;flex:none}
+.madeby .t{flex:1;min-width:200px;line-height:1.35}
+.madeby .t small{display:block;color:var(--muted);font-size:.85rem}
+.madeby .t strong{font-size:1.05rem}
+.madeby a.btn{padding:8px 14px;font-size:.92rem}
 </style>
 </head>
 <body>
 <div class="wrap">
-<nav><a class="brand" href="https://quantabyte.org">QuantaByte</a><div class="links"><a href="#install">Install</a><a href="#author">Author</a><a href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog">GitHub</a></div></nav>
+<nav><a class="brand" href="https://quantabyte.org"><img src="qb-logo.jpg" alt="QuantaByte logo" width="40" height="40">QuantaByte</a><div class="links"><a href="#install">Install</a><a href="#author">Author</a><a href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog">GitHub</a></div></nav>
+<div class="madeby">
+  <img src="qb-logo.jpg" alt="QuantaByte" width="52" height="52">
+  <div class="t"><small>Made by</small><strong>QuantaByte Pvt Ltd</strong> · Malik Zohaib Mustafa</div>
+  <a class="btn" href="https://quantabyte.org">quantabyte.org</a>
+  <a class="btn" href="https://www.linkedin.com/company/quantabyte.org">LinkedIn</a>
+</div>
 <header class="hero">
   <span class="pill">OPEN SOURCE · GPL v2</span>
   <h1>RDK X5 Wi-Fi watchdog: no more Wi-Fi hangs</h1>
   <p class="lead">The RDK X5's AIC8800 Wi-Fi sometimes stops passing traffic: the link looks up, nothing gets through, and <code>dmesg</code> fills with <code>tx msg fc retry fail</code>. This watchdog notices within a minute and brings the network back without a reboot.</p>
   <div class="cta"><a class="btn primary" href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog">View on GitHub</a><a class="btn" href="#install">Install</a></div>
-  <img src="og.png" width="1200" height="630" alt="RDK X5 Wi-Fi watchdog">
+  <img src="og.png" width="1200" height="630" alt="RDK X5 board with a working Wi-Fi signal: the RDK X5 Wi-Fi watchdog by QuantaByte">
 </header>
 <section><h2>How it recovers</h2>
 <div class="grid">
