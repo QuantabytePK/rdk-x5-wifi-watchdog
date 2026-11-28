@@ -1,0 +1,7 @@
+[Unit]
+Description=RDK X5 Wi-Fi watchdog (AIC8800 hang recovery)
+After=NetworkManager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/rdk-x5-wifi-watchdog
