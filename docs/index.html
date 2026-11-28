@@ -10,7 +10,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="QuantaByte">
 <meta property="og:title" content="RDK X5 Wi-Fi watchdog: no more Wi-Fi hangs">
 <meta property="og:description" content="Detects the AIC8800 Wi-Fi hang on the RDK X5 and recovers it automatically. Open source, by QuantaByte.">
-<meta property="og:url" content="https://quantabytepk.github.io/rdk-x5-wifi-watchdog/"><meta property="og:image" content="https://quantabytepk.github.io/rdk-x5-wifi-watchdog/og.png">
+<meta property="og:url" content="https://quantabytepk.github.io/rdk-x5-wifi-watchdog/"><meta property="og:image" content="https://quantabytepk.github.io/rdk-x5-wifi-watchdog/og.png?v=2">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
@@ -133,7 +133,7 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
   <h1>RDK X5 Wi-Fi watchdog: no more Wi-Fi hangs</h1>
   <p class="lead">The RDK X5's AIC8800 Wi-Fi sometimes stops passing traffic: the link looks up, nothing gets through, and <code>dmesg</code> fills with <code>tx msg fc retry fail</code>. This watchdog notices within a minute and brings the network back without a reboot.</p>
   <div class="cta"><a class="btn primary" href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog">View on GitHub</a><a class="btn" href="#install">Install</a></div>
-  <img src="og.png" width="1200" height="630" alt="RDK X5 board with a working Wi-Fi signal: the RDK X5 Wi-Fi watchdog by QuantaByte">
+  <img src="og.png?v=2" width="1200" height="630" alt="RDK X5 board with a working Wi-Fi signal: the RDK X5 Wi-Fi watchdog by QuantaByte">
 </header>
 <section><h2>How it recovers</h2>
 <div class="grid">
@@ -148,7 +148,7 @@ cd rdk-x5-wifi-watchdog
 ./install.sh</code></pre>
 <p>Watch it with <code>journalctl -t rdk-x5-wifi-watchdog -f</code>. Settings, dry-run mode and details are in the <a href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog#readme">README</a>.</p></section>
 <section><h2>More for the RDK X5</h2>
-<div class="grid"><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-imx708/"><h3>rdk-x5-imx708</h3><p>Raspberry Pi Camera Module 3 (IMX708) on the RDK X5: driver, autofocus and capture service.</p></a><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-inmp441/"><h3>rdk-x5-inmp441</h3><p>Add a microphone to the RDK X5: INMP441 I2S mic overlay and setup.</p></a></div></section>
+<div class="grid"><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-imx708/"><h3>rdk-x5-imx708</h3><p>Raspberry Pi Camera Module 3 (IMX708) on the RDK X5: driver, autofocus and capture service.</p></a><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-inmp441/"><h3>rdk-x5-inmp441</h3><p>Add a microphone to the RDK X5: INMP441 I2S mic overlay and setup.</p></a><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-ds3231/"><h3>rdk-x5-ds3231</h3><p>The right time on the RDK X5 without internet: DS3231 battery clock.</p></a></div></section>
 
 </div>
 <footer><div class="wrap">© QuantaByte Private Limited. rdk-x5-wifi-watchdog is open source under the GPL v2. RDK and D-Robotics belong to their owners; this project is not affiliated with them.</div></footer>

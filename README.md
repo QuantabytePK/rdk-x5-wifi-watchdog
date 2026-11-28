@@ -1,5 +1,7 @@
 # RDK X5 Wi-Fi watchdog: automatic recovery from AIC8800 Wi-Fi hangs
 
+![RDK X5 Wi-Fi watchdog, made by QuantaByte](docs/og.png)
+
 **RDK X5 Wi-Fi keeps disconnecting?** This watchdog keeps the D-Robotics RDK X5 on the network. It detects when the on-board AIC8800 Wi-Fi stops passing traffic ("tx msg fc retry fail" in dmesg) and recovers it without a reboot.
 
 The RDK X5's Wi-Fi sometimes hangs: the link still looks up, but nothing gets through, and `dmesg` fills with `tx msg fc retry fail`. Until now the only fix was a reboot. On a robot or a headless board, that means walking over to it.
@@ -58,6 +60,7 @@ RDK X5 (8 GB), RDK OS 3.5.0 (Ubuntu 22.04, kernel 6.1.83), on-board AIC8800 Wi-F
 ## Related
 
 - [rdk-x5-imx708](https://github.com/QuantabytePK/rdk-x5-imx708): Raspberry Pi Camera Module 3 on the RDK X5.
+- [rdk-x5-ds3231](https://github.com/QuantabytePK/rdk-x5-ds3231): the right time on the RDK X5 without internet.
 
 ## Author and contact
 
