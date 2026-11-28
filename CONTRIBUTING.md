@@ -15,8 +15,8 @@ Thank you for helping. A few rules keep this small project dependable.
 ## What a pull request needs
 
 * **Tested on a real board.** Say which RDK X5, which RDK OS version
-  (`cat /etc/version`), which `hobot-camera` version
-  (`dpkg -l hobot-camera`), which Wi-Fi setup, and what you ran.
+  (`cat /etc/version`), the Wi-Fi driver (`ethtool -i wlan0`), and what
+  you ran.
 * **One thing per pull request.** A fix and an unrelated clean-up are two
   pull requests.
 * **Plain explanations.** Say what was wrong, how you found it, and how you
@@ -25,14 +25,14 @@ Thank you for helping. A few rules keep this small project dependable.
   contribution is licensed GPL-2.0-only, and you confirm you have the right
   to submit it. Sign your commits off (`git commit -s`), which states exactly
   that (the Developer Certificate of Origin, https://developercertificate.org).
-* Do not paste code from datasheets or other drivers unless its licence
-  allows it under GPL-2.0, and say where it came from.
+* Do not paste code from elsewhere unless its licence allows it under
+  GPL-2.0, and say where it came from.
 
 ## Reporting a problem
 
-Use the issue form. The most useful things to include are the output of
-`journalctl -u imx708-csi -n 50 --no-pager` and of
-`python3 examples/imx708_cam.py --info`.
+Open an issue. The most useful things to include are the output of
+`journalctl -t rdk-x5-wifi-watchdog -n 50 --no-pager`, the last lines of
+`dmesg` around the disconnect, and `nmcli dev status`.
 
 ## Conduct
 
