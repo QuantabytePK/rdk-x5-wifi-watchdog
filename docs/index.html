@@ -78,39 +78,15 @@ footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);f
 .madeby .t small{display:block;color:var(--muted);font-size:.85rem}
 .madeby .t strong{font-size:1.05rem}
 .madeby a.btn{padding:8px 14px;font-size:.92rem}
+.top-author{padding:8px 0 4px}
+.top-author h2{font-size:1.2rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+.top-author .card{padding:18px}
 </style>
 </head>
 <body>
 <div class="wrap">
 <nav><a class="brand" href="https://quantabyte.org"><img src="qb-logo.jpg" alt="QuantaByte logo" width="40" height="40">QuantaByte</a><div class="links"><a href="#install">Install</a><a href="#author">Author</a><a href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog">GitHub</a></div></nav>
-<div class="madeby">
-  <img src="qb-logo.jpg" alt="QuantaByte" width="52" height="52">
-  <div class="t"><small>Made by</small><strong>QuantaByte Pvt Ltd</strong> · Malik Zohaib Mustafa</div>
-  <a class="btn" href="https://quantabyte.org">quantabyte.org</a>
-  <a class="btn" href="https://www.linkedin.com/company/quantabyte.org">LinkedIn</a>
-</div>
-<header class="hero">
-  <span class="pill">OPEN SOURCE · GPL v2</span>
-  <h1>RDK X5 Wi-Fi watchdog: no more Wi-Fi hangs</h1>
-  <p class="lead">The RDK X5's AIC8800 Wi-Fi sometimes stops passing traffic: the link looks up, nothing gets through, and <code>dmesg</code> fills with <code>tx msg fc retry fail</code>. This watchdog notices within a minute and brings the network back without a reboot.</p>
-  <div class="cta"><a class="btn primary" href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog">View on GitHub</a><a class="btn" href="#install">Install</a></div>
-  <img src="og.png" width="1200" height="630" alt="RDK X5 board with a working Wi-Fi signal: the RDK X5 Wi-Fi watchdog by QuantaByte">
-</header>
-<section><h2>How it recovers</h2>
-<div class="grid">
-<div class="card"><h3>1. Reconnect</h3><p>After two failed checks (30 s apart), it reconnects wlan0 through NetworkManager.</p></div>
-<div class="card"><h3>2. Reload the driver</h3><p>Only for the real firmware hang, and at most once per 30 minutes: the reload briefly drops USB and Ethernet too.</p></div>
-<div class="card"><h3>3. Keep trying</h3><p>Still down? It retries every few minutes, and checks Ethernet when a cable is in.</p></div>
-<div class="card"><h3>Hotspot safe</h3><p>It leaves Wi-Fi alone while the board runs as an access point.</p></div>
-</div></section>
-<section id="install"><h2>Install</h2>
-<pre><code>git clone https://github.com/QuantabytePK/rdk-x5-wifi-watchdog.git
-cd rdk-x5-wifi-watchdog
-./install.sh</code></pre>
-<p>Watch it with <code>journalctl -t rdk-x5-wifi-watchdog -f</code>. Settings, dry-run mode and details are in the <a href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog#readme">README</a>.</p></section>
-<section><h2>More for the RDK X5</h2>
-<div class="grid"><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-imx708/"><h3>rdk-x5-imx708</h3><p>Raspberry Pi Camera Module 3 (IMX708) on the RDK X5: driver, autofocus and capture service.</p></a></div></section>
-<section id="author">
+<section id="author" class="top-author">
   <h2>Made by QuantaByte</h2>
   <div class="card">
     <div class="person">
@@ -152,6 +128,28 @@ cd rdk-x5-wifi-watchdog
     </div>
   </div>
 </section>
+<header class="hero">
+  <span class="pill">OPEN SOURCE · GPL v2</span>
+  <h1>RDK X5 Wi-Fi watchdog: no more Wi-Fi hangs</h1>
+  <p class="lead">The RDK X5's AIC8800 Wi-Fi sometimes stops passing traffic: the link looks up, nothing gets through, and <code>dmesg</code> fills with <code>tx msg fc retry fail</code>. This watchdog notices within a minute and brings the network back without a reboot.</p>
+  <div class="cta"><a class="btn primary" href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog">View on GitHub</a><a class="btn" href="#install">Install</a></div>
+  <img src="og.png" width="1200" height="630" alt="RDK X5 board with a working Wi-Fi signal: the RDK X5 Wi-Fi watchdog by QuantaByte">
+</header>
+<section><h2>How it recovers</h2>
+<div class="grid">
+<div class="card"><h3>1. Reconnect</h3><p>After two failed checks (30 s apart), it reconnects wlan0 through NetworkManager.</p></div>
+<div class="card"><h3>2. Reload the driver</h3><p>Only for the real firmware hang, and at most once per 30 minutes: the reload briefly drops USB and Ethernet too.</p></div>
+<div class="card"><h3>3. Keep trying</h3><p>Still down? It retries every few minutes, and checks Ethernet when a cable is in.</p></div>
+<div class="card"><h3>Hotspot safe</h3><p>It leaves Wi-Fi alone while the board runs as an access point.</p></div>
+</div></section>
+<section id="install"><h2>Install</h2>
+<pre><code>git clone https://github.com/QuantabytePK/rdk-x5-wifi-watchdog.git
+cd rdk-x5-wifi-watchdog
+./install.sh</code></pre>
+<p>Watch it with <code>journalctl -t rdk-x5-wifi-watchdog -f</code>. Settings, dry-run mode and details are in the <a href="https://github.com/QuantabytePK/rdk-x5-wifi-watchdog#readme">README</a>.</p></section>
+<section><h2>More for the RDK X5</h2>
+<div class="grid"><a class="card" style="text-decoration:none;color:inherit" href="https://quantabytepk.github.io/rdk-x5-imx708/"><h3>rdk-x5-imx708</h3><p>Raspberry Pi Camera Module 3 (IMX708) on the RDK X5: driver, autofocus and capture service.</p></a></div></section>
+
 </div>
 <footer><div class="wrap">© QuantaByte Private Limited. rdk-x5-wifi-watchdog is open source under the GPL v2. RDK and D-Robotics belong to their owners; this project is not affiliated with them.</div></footer>
 </body></html>
